@@ -1,0 +1,30 @@
+.chat-container {
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+    text-align: center;
+}
+
+.chat-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.chat-box input {
+    flex: 1;
+    padding: 8px;
+}
+
+.chat-box button {
+    padding: 8px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.chat-response {
+    margin-top: 10px;
+    font-weight: bold;
+}
